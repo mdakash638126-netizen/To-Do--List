@@ -1,0 +1,107 @@
+/* style.css */
+ *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background:black;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      min-height:100vh;
+      padding:20px;
+    }
+
+    .todo-container{
+      width:100%;
+      max-width:500px;
+      background:white;
+      padding:25px;
+      border-radius:15px;
+    }
+
+    h1{
+      text-align:center;
+      margin-bottom:20px;
+      color:#0f172a;
+    }
+
+    .input-box{
+      display:flex;
+      gap:10px;
+      margin-bottom:20px;
+    }
+
+    .input-box input{
+      flex:1;
+      padding:12px;
+      border:2px solid #cbd5e1;
+      border-radius:8px;
+      outline:none;
+      font-size:16px;
+    }
+
+    .input-box button{
+      padding:12px 18px;
+      border:none;
+      background:#2563eb;
+      color:white;
+      border-radius:8px;
+      cursor:pointer;
+      font-size:16px;
+    }
+
+    .input-box button:hover{
+      background:#1d4ed8;
+    }
+
+    ul{
+      list-style:none;
+    }
+
+    li{
+      background:#f1f5f9;
+      padding:12px;
+      margin-bottom:10px;
+      border-radius:8px;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    li.completed span{
+      text-decoration: line-through;
+      color:gray;
+    }
+
+    .btn-group{
+      display:flex;
+      gap:8px;
+    }
+
+    .complete-btn{
+      background:#22c55e;
+      color:white;
+      border:none;
+      padding:6px 10px;
+      border-radius:5px;
+      cursor:pointer;
+    }
+
+    .delete-btn{
+      background:#ef4444;
+      color:white;
+      border:none;
+      padding:6px 10px;
+      border-radius:5px;
+      cursor:pointer;
+    }
+
+    .empty{
+      text-align:center;
+      color:gray;
+      margin-top:15px;
+    }
